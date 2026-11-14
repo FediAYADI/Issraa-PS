@@ -1,0 +1,77 @@
+{
+ "img/products/polyestere/fish_box_polystyrene.jpg": {
+  "image": "https://societe-caisson-tunisie.tn/fish5kg.jpg",
+  "source": "Société Caisson Tunisie",
+  "family": "fish2"
+ },
+ "img/products/polyestere/fish_box_polystyrene_6kg.jpg": {
+  "image": "https://societe-caisson-tunisie.tn/fish6kg.jpg",
+  "source": "Société Caisson Tunisie",
+  "family": "fish6"
+ },
+ "img/products/polyestere/fish_box_polystyrene_10kg.jpg": {
+  "image": "https://societe-caisson-tunisie.tn/fish10kg.jpg",
+  "source": "Société Caisson Tunisie",
+  "family": "fish10"
+ },
+ "img/products/polyestere/billes_polystyrene_expanse.jpg": {
+  "image": "https://societe-caisson-tunisie.tn/epsBrouille.jpg",
+  "source": "Société Caisson Tunisie",
+  "family": "billes"
+ },
+ "img/products/polyestere/caisson_polystyrène_volet_roulant.jpg": {
+  "image": "https://societe-caisson-tunisie.tn/stc/coff.jpeg",
+  "source": "Société Caisson Tunisie",
+  "family": "coffret"
+ },
+ "img/products/polyestere/polydrain_plp.png": {
+  "image": "https://leprieure1840.com/wp-content/uploads/2025/12/Polydrain-iD-450-Macro.png",
+  "source": "Le Prieuré (Polydrain)",
+  "family": "polydrain"
+ },
+ "img/products/polyestere/plaque_polystyrene_expanse.jpg": {
+  "image": "https://societe-caisson-tunisie.tn/plaque2cm.jpg",
+  "source": "Société Caisson Tunisie",
+  "family": "plaque_eps"
+ },
+ "img/products/polyestere/plaque_mousse_polyurethane.png": {
+  "image": "https://igtunisia.com.tn/wp-content/uploads/2021/11/Mousse-polyeruthane-1.png",
+  "source": "IGT Tunisie",
+  "family": "pu"
+ },
+ "img/products/polyestere/plateau_alveole_polystyrene.jpg": {
+  "image": "https://www.polycoq.com/136-thickbox_default/plateaux-alveolaires.jpg",
+  "source": "Polycoq Tunisie",
+  "family": "plateau"
+ },
+ "img/products/polyestere/isoplac_polcoq.jpg": {
+  "image": "https://www.polycoq.com/518-thickbox_default/isoplac.jpg",
+  "source": "Polycoq Tunisie",
+  "family": "isoplac"
+ },
+ "img/products/polyestere/plaque_liege_isolant.jpg": {
+  "image": "https://www.manorbois.com/wp-content/uploads/2018/11/isolation_liege_2.jpg",
+  "source": "Manorbois",
+  "family": "liege"
+ },
+ "img/products/polyestere/dalle_a_plots_polystyrene.jpg": {
+  "image": "https://www.polycoq.com/395-thickbox_default/dalle-a-plot.jpg",
+  "source": "Polycoq Tunisie",
+  "family": "dalle_plots"
+ },
+ "img/products/polyestere/dalle_emboitable_polystyrene.jpg": {
+  "image": "https://www.polycoq.com/395-thickbox_default/dalle-a-plot.jpg",
+  "source": "Polycoq Tunisie",
+  "family": "emboitable"
+ },
+ "img/products/polyestere/rouleau_aluflex_isolant.webp": {
+  "image": "https://generalmetal.tn/wp-content/uploads/2026/03/Plaques-calorifuges.webp",
+  "source": "General Metal Tunisie",
+  "family": "aluflex"
+ },
+ "img/products/polyestere/volet_roulant_monobloc_aluminium.webp": {
+  "image": "https://www.alusystem.tn/wp-content/uploads/2025/03/volet-roulant-aluminium-blanc-alu-system-tunisie-baie-vitree.webp",
+  "source": "Alusystem Tunisie",
+  "family": "monobloc"
+ }
+}

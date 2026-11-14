@@ -1,0 +1,85 @@
+{
+ "enduit-et-finition": [
+  "enduit-de-garnissage-ecopret-cachet-rouge-sac-25kg",
+  "enduit-de-garnissage-ecopret-cachet-rouge-seau-3kg",
+  "enduit-de-garnissage-smartopret-sp1-sac-20kg",
+  "enduit-de-garnissage-smartopret-sp1-seau-3kg",
+  "enduit-de-lissage-ecopret-cachet-bleu-sac-25kg",
+  "enduit-de-lissage-ecopret-cachet-bleu-seau-3kg",
+  "enduit-de-lissage-smartopret-sp2-sac-20kg",
+  "enduit-de-lissage-smartopret-sp2-seau-3kg",
+  "enduit-decoratif-tyrolien-beige-sac-25g",
+  "enduit-decoratif-tyrolien-blanc-sac-25g",
+  "enduit-decoratif-tyrolien-gris-sac-25g",
+  "etancheite-liquide-seau-smartproof-18l",
+  "seau-smartpate1-20kg",
+  "smartpate-1-seau-5kg",
+  "smartpate-2-seau-10kg",
+  "smartpate-2-seau-3kg"
+ ],
+ "enduit-et-finition/enduit-de-facade": [
+  "enduit-decoratif-tyrolien-beige-sac-25g",
+  "enduit-decoratif-tyrolien-blanc-sac-25g",
+  "enduit-decoratif-tyrolien-gris-sac-25g"
+ ],
+ "enduit-et-finition/enduit-de-finition": [
+  "enduit-de-garnissage-ecopret-cachet-rouge-sac-25kg",
+  "enduit-de-garnissage-ecopret-cachet-rouge-seau-3kg",
+  "enduit-de-garnissage-smartopret-sp1-sac-20kg",
+  "enduit-de-garnissage-smartopret-sp1-seau-3kg",
+  "enduit-de-lissage-ecopret-cachet-bleu-sac-25kg",
+  "enduit-de-lissage-ecopret-cachet-bleu-seau-3kg",
+  "enduit-de-lissage-smartopret-sp2-sac-20kg",
+  "enduit-de-lissage-smartopret-sp2-seau-3kg",
+  "etancheite-liquide-seau-smartproof-18l",
+  "seau-smartpate1-20kg",
+  "smartpate-1-seau-5kg",
+  "smartpate-2-seau-10kg",
+  "smartpate-2-seau-3kg"
+ ],
+ "enduit-et-finition/enduit-de-finition/enduit-interieur-exterieur": [
+  "enduit-de-garnissage-smartopret-sp1-sac-20kg",
+  "enduit-de-garnissage-smartopret-sp1-seau-3kg",
+  "enduit-de-lissage-smartopret-sp2-sac-20kg",
+  "enduit-de-lissage-smartopret-sp2-seau-3kg",
+  "etancheite-liquide-seau-smartproof-18l",
+  "seau-smartpate1-20kg",
+  "smartpate-1-seau-5kg",
+  "smartpate-2-seau-10kg",
+  "smartpate-2-seau-3kg"
+ ],
+ "enduit-et-finition/enduit-de-finition/enduit-interieur": [
+  "enduit-de-garnissage-ecopret-cachet-rouge-sac-25kg",
+  "enduit-de-garnissage-ecopret-cachet-rouge-seau-3kg",
+  "enduit-de-lissage-ecopret-cachet-bleu-sac-25kg",
+  "enduit-de-lissage-ecopret-cachet-bleu-seau-3kg"
+ ],
+ "enduit-et-finition/enduit-monocouche": [
+  "enduit-monocouche-s-pro-sac-25kg"
+ ],
+ "enduit-et-finition/enduit-pour-joints-de-plaques-de-platre": [
+  "enduit-a-joint-aquafiller-8h-sac-25kg",
+  "enduit-a-joint-aquafiller-8h-seau",
+  "enduit-a-joint-smartfiller-4h-sac-25kg",
+  "enduit-a-joint-smartfiller-8h-seau-3kg",
+  "enduit-a-jointsmartfiller-8h-sac-25kg",
+  "smartfiller-4h-seau"
+ ],
+ "colles-et-revetements": [
+  "ciment-colle-smartcol-s200-sac-25kg",
+  "ciment-colle-smartfix-s-100-sac-25kg",
+  "ciment-colle-smartflex-s-300-sac-25kg",
+  "mortier-colles-marteco-s50-sac-25g-blanc",
+  "smarteco-gris",
+  "smartjoint-beige",
+  "smartjoint-blanc",
+  "smartjoint-gris"
+ ],
+ "colles-et-revetements/colles-a-carrelage": [
+  "ciment-colle-smartcol-s200-sac-25kg",
+  "ciment-colle-smartfix-s-100-sac-25kg",
+  "ciment-colle-smartflex-s-300-sac-25kg",
+  "mortier-colles-marteco-s50-sac-25g-blanc",
+  "smarteco-gris"
+ ]
+}

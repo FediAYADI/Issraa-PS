@@ -1,0 +1,40 @@
+
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Error 404</title>
+	<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+	<link rel="stylesheet" href="/app/assets/dist/app.css">
+
+		<meta http-equiv="refresh" content="2;url=/">
+	</head>
+
+<body class="layout-top-nav">
+	
+		<!-- Content Wrapper. Contains page content -->
+		  <div class="content-wrapper" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+			<!-- Main content -->
+			<section class="content">
+				<div class="error-page clearfix" style="margin-top: 40vh; transform: translateY(-50%)">
+					<h2 class="headline text-yellow" style="margin-top: 10px">404</h2>
+
+					<div class="error-content">
+						<h3><i class="fa fa-warning text-yellow"></i> Page non trouvée.</h3>
+
+						<p>
+							Erreur 404 
+								<br />En attendant, vous pouvez <a href="/">retourner à la page d'accueil</a> si vous n'êtes pas automatiquement redirigé. 
+						</p>
+					</div>
+				</div>
+				<!-- /.error-page -->
+			</section>
+			<!-- /.content -->
+		</div>
+		<!-- /.content-wrapper -->
+	
+</body>
+</html>

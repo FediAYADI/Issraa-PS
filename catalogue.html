@@ -3,7 +3,6 @@
 
 <head>
     <meta charset="utf-8">
-    <link rel="icon" href="C:\Users\MSI-ALFRED\Desktop\IPS\icon.png" type="image/png">
     <title>IPS - Société Issraa des produits spéciaux - Catalogue</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
@@ -11,6 +10,8 @@
 
     <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon">
+    <link href="img/favicon-32.png" rel="icon" type="image/png" sizes="32x32">
+    <link href="img/favicon-180.png" rel="apple-touch-icon">
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -314,11 +315,10 @@
         const categoryDisplayNames = {
             'afrochim': 'AFROCHIM',
             'appareillage': 'Appareillage',
-            'cbk': 'CBK',
             'derbigum': 'DERBIGUM',
             'divers': 'Divers',
             'geko': 'GEKO',
-            'golden-chimijoint': 'Golden Chimijoint',
+            'golden-chimijoint': 'Carraux Joint',
             'isolation thermique': 'Isolation Thermique',
             'mat.construction': 'Matériaux de Construction',
             'outillage': 'Outillage',
@@ -330,9 +330,17 @@
             'rideau store': 'Rideau & Store',
             'sika': 'SIKA',
             'isomat': 'ISOMAT',
-            'smart-t.membrane': 'Smart-T Membrane',
+            'smart-t.membrane': 'Smart Tunisie Membrane',
             'électricité': 'Électricité'
         };
+
+        // Dropdown display order
+        const categoryOrder = [
+            'sika', 'derbigum', 'isomat', 'afrochim', 'geko', 'polyestere',
+            'pvc', 'smart-t.membrane', 'isolation thermique', 'mat.construction',
+            'appareillage', 'outillage', 'divers', 'golden-chimijoint',
+            'peinture', 'plomberie', 'électricité', 'piscine', 'rideau store'
+        ];
 
         // Initialize the page
         document.addEventListener('DOMContentLoaded', function() {
@@ -344,7 +352,7 @@
                 loadCategory(category);
             } else {
                 // If no category specified, load first category
-                const firstCategory = Object.keys(productCatalogue)[0];
+                const firstCategory = categoryOrder.find(cat => productCatalogue[cat]);
                 loadCategory(firstCategory);
             }
         });
@@ -353,7 +361,7 @@
             const dropdown = document.getElementById('catalogueDropdown');
             dropdown.innerHTML = '';
 
-            Object.keys(productCatalogue).forEach(cat => {
+            categoryOrder.filter(cat => productCatalogue[cat]).forEach(cat => {
                 const link = document.createElement('a');
                 link.className = 'dropdown-item';
                 link.href = `catalogue.html?category=${encodeURIComponent(cat)}`;
@@ -399,7 +407,7 @@
             const imageSrc = product.image || getCategoryImage(category, index);
 
             card.innerHTML = `
-                <img src="${imageSrc}" alt="${product.name}" class="product-image" onerror="this.src='img/placeholder.jpg'">
+                <img src="${imageSrc}" alt="${product.name}" class="product-image"${product.imagePosition ? ` style="object-position: ${product.imagePosition}"` : ''} onerror="this.src='img/placeholder.jpg'">
                 <div class="product-info">
                     <h5 class="product-name">${product.name}</h5>
                 </div>

@@ -3,7 +3,7 @@
     "category": "geko",
     "product_name": "GEKO ANCHOR PRO - 300ML",
     "code": "06ANC300",
-    "image_path": "img/products/geko/GEKO_ANCHOR PRO_300ML.jpegg",
+    "image_path": "img/products/geko/GEKO_ANCHOR PRO_300ML.jfif",
     "image_source": "https://www.facebook.com/geko.tn/videos/-une-nouvelle-r%C3%A9f%C3%A9rence-arrive-chez-geko-toujours-%C3%A0-la-pointe-de-la-technologie-/1875210093438924/",
     "manufacturer": "GEKO",
     "verification_status": "verified"
@@ -181,15 +181,6 @@
   },
   {
     "category": "geko",
-    "product_name": "FM 2000 WHITE DEUTSCHCOLOR",
-    "code": "06CLE005",
-    "image_path": "",
-    "image_source": "",
-    "manufacturer": "GEKO (pending verification)",
-    "verification_status": "uncertain"
-  },
-  {
-    "category": "geko",
     "product_name": "CIMENT COLLE GEKO CM10 GRIS - SAC 25KG",
     "code": "06CM10025",
     "image_path": "img/products/geko/CIMENT_COLLE_GEKO_CM10_GRIS_-_SAC_25KG.webp",
@@ -289,9 +280,9 @@
   },
   {
     "category": "geko",
-    "product_name": "GEOTEX GT60 - LE ML",
+    "product_name": "GEKOTEX GT60",
     "code": "06GEOT01",
-    "image_path": "",
+    "image_path": "img/products/geko/GEKOTEX GT60.jfif",
     "image_source": "",
     "manufacturer": "GEKO (pending verification)",
     "verification_status": "uncertain"
@@ -379,7 +370,7 @@
   },
   {
     "category": "geko",
-    "product_name": "WATERPROOF LR100 SEAU 20KG GEKO",
+    "product_name": "WATERPROOF LR100 SEAU 5KG/20KG GEKO",
     "code": "06WP100020",
     "image_path": "img/products/geko/WATERPROOF_LR100_SEAU_20KG_GEKO.webp",
     "image_source": "https://geko.tn/wp-content/uploads/2025/11/WaterProof-LR-100-AL.webp",
@@ -392,15 +383,6 @@
     "code": "06WP2002K",
     "image_path": "img/products/geko/WATERPROOF_2K_P200_KIT_20KG_GEKO.webp",
     "image_source": "https://geko.tn/wp-content/uploads/2025/11/Water-Proof-2kp200-bicomposant.jpg",
-    "manufacturer": "GEKO",
-    "verification_status": "verified"
-  },
-  {
-    "category": "geko",
-    "product_name": "WATERPROOF LR100 SEAU 05KG GEKO",
-    "code": "06WPR005",
-    "image_path": "img/products/geko/WATERPROOF_LR100_SEAU_05KG_GEKO.webp",
-    "image_source": "https://geko.tn/wp-content/uploads/2025/11/WaterProof-LR-100-AL.webp",
     "manufacturer": "GEKO",
     "verification_status": "verified"
   }

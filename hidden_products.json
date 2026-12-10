@@ -6340,6 +6340,16 @@
     "hidden_reason": "qte_0"
   },
   {
+    "category": "geko",
+    "product_name": "FM 2000 WHITE DEUTSCHCOLOR",
+    "code": "06CLE005",
+    "image_path": "img/products/geko/FM_2000_WHITE_DEUTSCHCOLOR.png",
+    "image_source": "",
+    "manufacturer": "GEKO (pending verification)",
+    "verification_status": "verified",
+    "hidden_reason": "qte_0"
+  },
+  {
     "category": "golden-chimijoint",
     "product_name": "GOLDEN JOINT BEIGE CLAIR (CJ108) - SEAU 3KG",
     "code": "17CJBC003",

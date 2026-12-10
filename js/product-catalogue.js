@@ -1410,7 +1410,8 @@ const productCatalogue = {
     "geko": [
         {
             "name": "GEKO ANCHOR PRO - 300ML",
-            "image": "img/products/geko/GEKO_ANCHOR PRO_300ML.jpeg"
+            "image": "img/products/geko/GEKO_ANCHOR PRO_300ML.jfif",
+            "imagePosition": "center 30%"
         },
         {
             "name": "BATONNET HOT MELT TRANSLUCIDE 1505 - GEKO SAC 1KG",
@@ -1445,10 +1446,6 @@ const productCatalogue = {
             "image": "img/products/geko/CARRO-JOINT_GEKO_CE50_MARRON_CLAIR__-_S.3KG.webp"
         },
         {
-            "name": "FM 2000 WHITE DEUTSCHCOLOR",
-            "image": "img/products/geko/FM_2000_WHITE_DEUTSCHCOLOR.png"
-        },
-        {
             "name": "CIMENT COLLE GEKO CM10 BLANC - SAC 25KG",
             "image": "img/products/geko/CIMENT_COLLE_GEKO_CM10_BLANC_-_SAC_25KG.webp"
         },
@@ -1473,8 +1470,9 @@ const productCatalogue = {
             "image": "img/products/geko/GEKODUR_3-1__COLLE_-_KIT_400GR.webp"
         },
         {
-            "name": "GEOTEX GT60 - LE ML",
-            "image": "img/products/geko/GEOTEX_GT60 _LE_ML.webp"
+            "name": "GEKOTEX GT60",
+            "image": "img/products/geko/GEKOTEX GT60.jfif",
+            "imagePosition": "center 30%"
         },
         {
             "name": "GEKOLATEX - 1L",
@@ -1493,16 +1491,12 @@ const productCatalogue = {
             "image": "img/products/geko/PRIMER_SEAU_05KG_-_GEKO.webp"
         },
         {
-            "name": "WATERPROOF LR100 SEAU 20KG GEKO",
+            "name": "WATERPROOF LR100 SEAU 5KG/20KG GEKO",
             "image": "img/products/geko/WATERPROOF_LR100_SEAU_20KG_GEKO.webp"
         },
         {
             "name": "WATERPROOF 2K P200 KIT 20KG GEKO",
             "image": "img/products/geko/WATERPROOF_2K_P200_KIT_20KG_GEKO.webp"
-        },
-        {
-            "name": "WATERPROOF LR100 SEAU 05KG GEKO",
-            "image": "img/products/geko/WATERPROOF_LR100_SEAU_05KG_GEKO.webp"
         }
     ],
     "golden-chimijoint": [

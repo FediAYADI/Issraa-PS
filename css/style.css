@@ -830,3 +830,106 @@ h6,
 @keyframes ipsFadeUp {
     to { opacity: 1; transform: translateY(0); }
 }
+
+/* ============================================
+   Partner Logo Marquee - "Notre Partenaire"
+   ============================================ */
+.partner-section {
+    background-color: #000000;
+}
+
+.partner-label {
+    color: #dfb00b;
+    letter-spacing: 2px;
+}
+
+.partner-title {
+    color: #ffffff;
+}
+
+.partner-marquee {
+    overflow: hidden;
+    padding-bottom: 50px;
+}
+
+.partner-track {
+    display: flex;
+    width: max-content;
+    animation: partner-scroll 35s linear infinite;
+}
+
+.partner-marquee:hover .partner-track {
+    animation-play-state: paused;
+}
+
+.partner-set {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 0 30px;
+}
+
+.partner-logo-wrap {
+    flex: 0 0 auto;
+    height: 90px;
+    min-width: 180px;
+    padding: 15px 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.partner-logo-wrap:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .35);
+}
+
+.partner-logo {
+    max-height: 56px;
+    max-width: 150px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(1);
+    opacity: .75;
+    transition: filter .3s ease, opacity .3s ease;
+}
+
+.partner-logo-wrap:hover .partner-logo {
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+.partner-empty {
+    color: rgba(255, 255, 255, .6);
+    text-align: center;
+    padding-bottom: 50px;
+    margin: 0;
+}
+
+@keyframes partner-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+@media (max-width: 991px) {
+    .partner-set { gap: 40px; padding: 0 20px; }
+    .partner-logo-wrap { height: 75px; min-width: 150px; }
+    .partner-logo { max-height: 46px; max-width: 120px; }
+    .partner-track { animation-duration: 28s; }
+}
+
+@media (max-width: 575px) {
+    .partner-set { gap: 25px; padding: 0 15px; }
+    .partner-logo-wrap { height: 65px; min-width: 120px; padding: 10px 15px; border-radius: 10px; }
+    .partner-logo { max-height: 40px; max-width: 95px; }
+    .partner-track { animation-duration: 22s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .partner-track { animation: none; }
+    .partner-marquee { overflow-x: auto; }
+}

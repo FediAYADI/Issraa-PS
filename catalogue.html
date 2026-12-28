@@ -83,6 +83,15 @@
             line-height: 1.4;
         }
 
+        .product-category {
+            font-size: 12px;
+            color: #dfb00b;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin: 8px 0 0;
+            text-align: center;
+        }
+
         .category-header {
             background-color: #000000;
             padding: 60px 0;
@@ -159,7 +168,7 @@
                 <div style="background-color: #000000; color: #dfb00b;" class="h-100 d-inline-flex align-items-center ">
                     <span>Suivez-nous:</span>
                     <a style="background-color: #000000; color: #dfb00b;" class="btn btn-link " href="https://www.facebook.com/ste.issraa/"><i class="fab fa-facebook-f"></i></a>
-                    <a style="background-color: #000000; color: #dfb00b;" class="btn btn-link " href="https://www.instagram.com/ste.issraa.produits.speciaux/"><i class="fab fa-instagram"></i></a>
+                    <a style="background-color: #000000; color: #dfb00b;" class="btn btn-link " href="https://www.instagram.com/issraa.ps.tn/"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
             <div class="col-lg-6 text-end">
@@ -181,7 +190,7 @@
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto p-4 p-lg-0">
+            <div class="navbar-nav mx-auto p-4 p-lg-0">
                 <a href="index.html" class="nav-item nav-link">Accueil</a>
                 <a href="about.html" class="nav-item nav-link">À propos</a>
                 <a href="service.html" class="nav-item nav-link">Prestations de service</a>
@@ -193,6 +202,10 @@
                 </div>
                 <a href="contact.html" class="nav-item nav-link">Contact</a>
             </div>
+            <form class="d-flex align-items-center px-4 py-3 p-lg-0" action="catalogue.html" method="get" role="search">
+                <input type="search" name="search" class="form-control rounded-0 bg-transparent" placeholder="Rechercher un produit..." aria-label="Rechercher un produit" style="max-width: 240px; border: none; border-bottom: 1px solid #dfb00b; box-shadow: none;">
+                <button type="submit" class="btn btn-link p-0 ms-2" aria-label="Rechercher" style="color: #dfb00b;"><i class="fa fa-search"></i></button>
+            </form>
         </div>
     </nav>
     <!-- Navbar End -->
@@ -239,7 +252,7 @@
                     <div class="d-flex pt-3">
                         <a style="background-color: #000000; color: #dfb00b;" class=" btn btn-square btn- rounded-circle me-2" href="https://www.facebook.com/ste.issraa/"><i
                                 class="fab fa-facebook-f"></i></a>
-                        <a style="background-color: #000000; color: #dfb00b;" class="btn btn-square btn- rounded-circle me-2" href="https://www.instagram.com/ste.issraa.produits.speciaux/"><i
+                        <a style="background-color: #000000; color: #dfb00b;" class="btn btn-square btn- rounded-circle me-2" href="https://www.instagram.com/issraa.ps.tn/"><i
                                 class="fab fa-instagram"></i></a>
                         <a style="background-color: #000000; color: #dfb00b; " class="btn btn-square btn- rounded-circle me-2" href="https://www.linkedin.com/in/sofien-ayadi-778b02146/"><i
                                 class="fab fa-linkedin-in"></i></a>
@@ -310,6 +323,7 @@
         // Get category from URL parameter
         const urlParams = new URLSearchParams(window.location.search);
         const category = urlParams.get('category');
+        const searchQuery = urlParams.get('search');
 
         // Category display names mapping
         const categoryDisplayNames = {
@@ -347,8 +361,10 @@
             // Populate dropdown
             populateDropdown();
 
-            // Load category
-            if (category && productCatalogue[category]) {
+            // Load category or perform search
+            if (searchQuery && searchQuery.trim()) {
+                performSearch(searchQuery.trim());
+            } else if (category && productCatalogue[category]) {
                 loadCategory(category);
             } else {
                 // If no category specified, load first category
@@ -399,17 +415,57 @@
             });
         }
 
-        function createProductCard(product, category, index) {
+        function performSearch(query) {
+            const normalizedQuery = normalizeText(query);
+
+            document.getElementById('categoryTitle').textContent = `Recherche : ${query}`;
+            document.getElementById('categorySubtitle').textContent = 'Résultats de recherche dans notre catalogue';
+            document.getElementById('breadcrumbCategory').textContent = 'Recherche';
+            document.title = `IPS - Recherche : ${query} - Catalogue`;
+
+            const grid = document.getElementById('catalogueGrid');
+            grid.innerHTML = '';
+
+            const categoriesToSearch = (category && productCatalogue[category])
+                ? [category]
+                : categoryOrder.filter(cat => productCatalogue[cat]);
+
+            let resultsCount = 0;
+            categoriesToSearch.forEach(cat => {
+                productCatalogue[cat].forEach((product, index) => {
+                    if (normalizeText(product.name).includes(normalizedQuery)) {
+                        grid.appendChild(createProductCard(product, cat, index, true));
+                        resultsCount++;
+                    }
+                });
+            });
+
+            if (resultsCount === 0) {
+                grid.innerHTML = `<div class="col-12 text-center py-5"><p class="fs-5">Aucun produit trouvé pour « ${query} ».</p></div>`;
+            }
+        }
+
+        function normalizeText(text) {
+            return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function createProductCard(product, category, index, showCategory) {
             const card = document.createElement('div');
             card.className = 'product-card';
 
             // Use image from catalogue data if available, otherwise fallback
             const imageSrc = product.image || getCategoryImage(category, index);
+            const categoryLabel = showCategory
+                ? `<p class="product-category">${categoryDisplayNames[category] || category.toUpperCase()}</p>`
+                : '';
 
             card.innerHTML = `
                 <img src="${imageSrc}" alt="${product.name}" class="product-image"${product.imagePosition ? ` style="object-position: ${product.imagePosition}"` : ''} onerror="this.src='img/placeholder.jpg'">
                 <div class="product-info">
-                    <h5 class="product-name">${product.name}</h5>
+                    <div>
+                        <h5 class="product-name">${product.name}</h5>
+                        ${categoryLabel}
+                    </div>
                 </div>
             `;
 

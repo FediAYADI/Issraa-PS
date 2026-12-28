@@ -56,7 +56,7 @@
                 <div style="background-color: #000000; color: #dfb00b;" class="h-100 d-inline-flex align-items-center ">
                     <span>Suivez-nous:</span>
                     <a style="background-color: #000000; color: #dfb00b;" class="btn btn-link " href="https://www.facebook.com/ste.issraa/"><i class="fab fa-facebook-f"></i></a>
-                    <a style="background-color: #000000; color: #dfb00b;" class="btn btn-link " href="https://www.instagram.com/ste.issraa.produits.speciaux/"><i class="fab fa-instagram"></i></a>
+                    <a style="background-color: #000000; color: #dfb00b;" class="btn btn-link " href="https://www.instagram.com/issraa.ps.tn/"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
             <div class="col-lg-6 text-end">
@@ -79,7 +79,7 @@
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto p-4 p-lg-0">
+            <div class="navbar-nav mx-auto p-4 p-lg-0">
                 <a href="index.html" class="nav-item nav-link active">Accueil</a>
                 <a href="about.html" class="nav-item nav-link">À propos</a>
                 <a href="service.html" class="nav-item nav-link">Prestations de service</a>
@@ -109,6 +109,10 @@
                 </div>
                 <a href="contact.html" class="nav-item nav-link">Contact</a>
             </div>
+            <form class="d-flex align-items-center px-4 py-3 p-lg-0" action="catalogue.html" method="get" role="search">
+                <input type="search" name="search" class="form-control rounded-0 bg-transparent" placeholder="Rechercher un produit..." aria-label="Rechercher un produit" style="max-width: 240px; border: none; border-bottom: 1px solid #dfb00b; box-shadow: none;">
+                <button type="submit" class="btn btn-link p-0 ms-2" aria-label="Rechercher" style="color: #dfb00b;"><i class="fa fa-search"></i></button>
+            </form>
             <!-- <a href="" class="btn btn-primary px-3 d-none d-lg-block">Get A Quote</a> -->
         </div>
     </nav>
@@ -427,6 +431,51 @@
     <!-- Service End -->
 
 
+    <!-- Partner Start -->
+    <div class="partner-section">
+        <div class="container-xxl pt-5">
+            <div class="text-center mx-auto pb-4 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="text-uppercase partner-label">Notre Partenaire</p>
+                <h1 class="display-5 partner-title mb-4">Ils nous font confiance</h1>
+            </div>
+        </div>
+        <div class="partner-marquee" id="partnerMarquee">
+                <div class="partner-track" id="partnerTrack">
+                    <div class="partner-set" id="partnerSet">
+                        <!-- Partner logos: add one block per logo, e.g.
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/NAME.png" alt="Partner name"></div>
+                        -->
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/sika.jpg" alt="SIKA"></div>
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/derbigum.jpg" alt="DERBIGUM"></div>
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/isomat.jpg" alt="ISOMAT"></div>
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/afrochim.jpg" alt="AFROCHIM"></div>
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/geko.jpg" alt="GEKO"></div>
+                        <div class="partner-logo-wrap"><img class="partner-logo" src="img/partners/smartBat.jfif" alt="SmartBat"></div>
+                    </div>
+                </div>
+            </div>
+            <p class="partner-empty" id="partnerEmpty" style="display: none;">Nos partenaires seront bientôt présentés ici.</p>
+    </div>
+    <script>
+        (function () {
+            var set = document.getElementById('partnerSet');
+            var marquee = document.getElementById('partnerMarquee');
+            var empty = document.getElementById('partnerEmpty');
+            if (!set || !marquee) return;
+            if (!set.querySelector('img.partner-logo')) {
+                marquee.style.display = 'none';
+                if (empty) empty.style.display = '';
+                return;
+            }
+            if (empty) empty.style.display = 'none';
+            var clone = set.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            document.getElementById('partnerTrack').appendChild(clone);
+        })();
+    </script>
+    <!-- Partner End -->
+
+
     <!-- Project Start -->
     <!-- Project End -->
 
@@ -587,7 +636,7 @@
                     <div class="d-flex pt-3">
                         <a style="background-color: #000000; color: #dfb00b;" class=" btn btn-square btn- rounded-circle me-2" href="https://www.facebook.com/ste.issraa/"><i
                                 class="fab fa-facebook-f"></i></a>
-                        <a style="background-color: #000000; color: #dfb00b;" class="btn btn-square btn- rounded-circle me-2" href="ttps://www.instagram.com/ste.issraa.produits.speciaux/"><i
+                        <a style="background-color: #000000; color: #dfb00b;" class="btn btn-square btn- rounded-circle me-2" href="https://www.instagram.com/issraa.ps.tn/"><i
                                 class="fab fa-instagram"></i></a>
                         <a style="background-color: #000000; color: #dfb00b; " class="btn btn-square btn- rounded-circle me-2" href="https://www.linkedin.com/in/sofien-ayadi-778b02146/"><i
                                 class="fab fa-linkedin-in"></i></a>
